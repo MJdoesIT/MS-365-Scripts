@@ -2,14 +2,8 @@ Microsoft 365 PowerShell Scripts
 Collection of PowerShell scripts used for Microsoft 365 administration, automation, reporting, and migrations.
 
 
-Technologies
-Microsoft 365
-Exchange Online
-Entra ID
-Intune
-SharePoint Online
-PowerShell
-Azure
+
+
 Featured Scripts
 Disable-Users.ps1
 Disables user accounts and supports offboarding processes.
@@ -34,4 +28,3 @@ PowerShell Automation
 Identity Management
 Reporting and Auditing
 Cloud Administration
-
