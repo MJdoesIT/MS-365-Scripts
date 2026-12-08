@@ -20,11 +20,4 @@ Reports SharePoint Online sites and associated permissions.
 Update-UPN.ps1
 Updates User Principal Names during migrations or domain changes.
 
-Skills Demonstrated
-Microsoft 365 Administration
-Exchange Online Management
-SharePoint Online Administration
-PowerShell Automation
-Identity Management
-Reporting and Auditing
-Cloud Administration
+
