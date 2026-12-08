@@ -1,9 +1,6 @@
 Microsoft 365 PowerShell Scripts
 Collection of PowerShell scripts used for Microsoft 365 administration, automation, reporting, and migrations.
 
-About Me
-Marcus Jackson
-Systems Administrator
 
 Technologies
 Microsoft 365
