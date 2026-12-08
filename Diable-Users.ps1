@@ -13,5 +13,3 @@ ForEach-Object {
     Update-MgUser -USerId
 }
 
-#missing the conditional staement to check if the item is an excluded admin
-#change admin accounts to ours. We need to be excluded 
